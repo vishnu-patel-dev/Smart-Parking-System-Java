@@ -1,2 +1,14 @@
-# Smart-Parking-System-Java
-A Smart Parking Management System developed using Java. This project manages two-wheeler and four-wheeler vehicle parking, vehicle records, parking hours, and automatic parking fee calculation. It provides a simple and user-friendly parking management solution.
+# Smart Parking Management System (Java)
+
+A simple console-based Java project for managing two-wheeler and four-wheeler parking.
+
+## Fee rules
+- Two Wheeler: ₹20 per hour
+- Four Wheeler: ₹50 per hour
+
+## Run in NetBeans
+1. Create a Java Application project named `SmartParkingSystem`.
+2. Copy `src/SmartParkingSystem.java` into the project's source package (or default package).
+3. Run the file.
+
+This is an educational console prototype. It uses in-memory data, so records reset when the program exits.
